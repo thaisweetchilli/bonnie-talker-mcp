@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bonnietalker/bonnie-talker",
+  "title": "Bonnie Talker — Alcohol Gifting, Bottle Comparisons & Live UK/US/EU Deals",
+  "description": "Compare 329+ bottles by flavour, build cocktail gift sets and check live UK, US and EU shelf prices.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bonnietalker.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.bonnietalker.com/api/v1/mcp"
+    }
+  ]
+}
